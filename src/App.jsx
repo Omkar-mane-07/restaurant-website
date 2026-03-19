@@ -1,9 +1,12 @@
 
 
-import {BrowserRouter, Route, Routes} from "react-router-dom"
-import Homee from "./Homee"
-import Login from "./Login"
+import { Route, Routes} from "react-router-dom"
 import Navbar from "./Navbar"
+import About from "./About"
+import Homee from "./Homee"
+import Menus from "./Menus"
+import Reservation from "./Reservation"
+import Logine from "./Logine"
 
 
 function App() {
@@ -11,14 +14,16 @@ function App() {
 
   return (
     <>
-<Navbar/>
- <BrowserRouter>
+    <Navbar/>
         <Routes>
           
           <Route path='/' element={<Homee/>} />
-          <Route path='/login' element={<Login/>} />
+          <Route path='/about' element={<About/>} />
+          <Route path='/menus' element={<Menus/>} />
+          <Route path='/reservation' element={<Reservation/>} />
+          <Route path='/login' element={<Logine/>} />
+
         </Routes>
-        </BrowserRouter>
     </>
   )
 }
